@@ -18,14 +18,14 @@ MUSICA_CARNAVAL_ARQUIVO_LOCAL = "musica.mp3"
 
 ARQUIVO_CONVIDADOS = "convidados.json"
 CONVIDADOS_PADRAO = [
-    {"nome": "Octaner", "status": "Talvez"},
-    {"nome": "William", "status": "Talvez"},
-    {"nome": "Stevan", "status": "Talvez"},
-    {"nome": "Rafael", "status": "Talvez"},
-    {"nome": "Nilton", "status": "Talvez"},
-    {"nome": "Lucas", "status": "Talvez"},
-    {"nome": "Xandão", "status": "Talvez"},
-    {"nome": "Ricardinho", "status": "Talvez"},
+    {"nome": "Octaner", "status": "Confirmado"},
+    {"nome": "William", "status": "Confirmado"},
+    {"nome": "Stevan", "status": "Confirmado"},
+    {"nome": "Rafael", "status": "Confirmado"},
+    {"nome": "Nilton", "status": "Confirmado"},
+    {"nome": "Lucas", "status": "Confirmado"},
+    {"nome": "Xandão", "status": "Confirmado"},
+    {"nome": "Ricardinho", "status": "Confirmado"},
     {"nome": "+5 Elegantes mulheres", "status": "Talvez"},
 ]
 
@@ -269,13 +269,13 @@ def laudos_de_uploads(arquivos):
 
 
 _itens_pessoais = [
-    {"item": "Aluguel da casa", "situacao": "nada"},
-    {"item": "Aluguel dos carros", "situacao": "nada"},
-    {"item": "Bebidas", "situacao": "nada"},
+    {"item": "Aluguel da casa", "situacao": "em andamento"},
+    {"item": "Aluguel dos carros", "situacao": "em andamento"},
+    {"item": "Bebidas", "situacao": "em andamento"},
     {"item": "Bebidas para as mina", "situacao": "nada"},
-    {"item": "As mina", "situacao": "nada"},
+    {"item": "As mina", "situacao": "em andamento"},
     {"item": "Narguile", "situacao": "nada"},
-    {"item": "Folgas", "situacao": "nada"},
+    {"item": "Folgas", "situacao": "feito"},
     {"item": "Motoristas", "situacao": "nada"},
     {"item": "Shape", "situacao": "nada"},
     {"item": "Fantasias", "situacao": "nada"}
