@@ -21,12 +21,11 @@ CONVIDADOS_PADRAO = [
     {"nome": "Octaner", "status": "Confirmado"},
     {"nome": "William", "status": "Confirmado"},
     {"nome": "Stevan", "status": "Confirmado"},
-    {"nome": "Rafael", "status": "Confirmado"},
-    {"nome": "Nilton", "status": "Confirmado"},
+    {"nome": "Nilton + Mina dele", "status": "Confirmado"},
     {"nome": "Lucas", "status": "Confirmado"},
     {"nome": "Xandão", "status": "Confirmado"},
     {"nome": "Ricardinho", "status": "Confirmado"},
-    {"nome": "+5 Elegantes mulheres", "status": "Talvez"},
+    {"nome": "+5 Elegantes mulheres", "status": "Não vai"},
 ]
 
 TABELA_PONTUACAO_CARNAVAL = [
@@ -333,6 +332,7 @@ def render_contador_carnaval():
     Mostra um contador regressivo (dias, horas, minutos) até o Carnaval 2027,
     com confetes, emojis flutuantes e visual animado.
     Terça-feira de Carnaval 2027: 09/02/2027 (horário de Brasília).
+    Partimos na quinta-feira dia 04/02/2027
     """
 
     components.html(
